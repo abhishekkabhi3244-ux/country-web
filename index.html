@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Country Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet" />
+   <link rel="stylesheet" href="css/style.css">
+   <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">Countries</div>
+  <input type="checkbox" id="menu-toggle">
+  <label for="menu-toggle" class="hamburger">&#9776;</label>
+  <ul class="nav">
+    <li><a href="#" class="active">All</a></li>
+    <li><a href="#">Asia</a></li>
+    <li><a href="#">Europe</a></li>
+  </ul>
+</header>
+
+<section class="home">
+  <div class="welcome">
+    <span class="line left"></span>
+    <h1>WELCOME</h1>
+    <span class="line right"></span>
+  </div>
+  <div class="home-images">
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide"><img src="img/slide image 1.png" alt="Image 1" /></div>
+        <div class="swiper-slide"><img src="img/slide image 2.png" alt="Image 2" /></div>
+        <div class="swiper-slide"><img src="img/slide image 3.png" alt="Image 3" /></div>
+      </div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+    </div>
+    <div class="fixed-image"><img src="img/right image.png" alt="Fixed Image" /></div>
+  </div>
+</section>
+
+<section class="cards">
+  <div class="card-columns">
+    <div class="left-column">
+      <!-- 6 cards -->
+      <div class="card"><img src="img/1.png" alt=""><div class="card-info"><h3>Afghanistan</h3><p>Asia</p></div></div>
+      <div class="card"><img src="img/2.png" alt=""><div class="card-info"><h3>Afghanistan</h3><p>Asia</p></div></div>
+      <div class="card"><img src="img/3.png" alt=""><div class="card-info"><h3>Afghanistan</h3><p>Asia</p></div></div>
+      <div class="card"><img src="img/4.png" alt=""><div class="card-info"><h3>Afghanistan</h3><p>Asia</p></div></div>
+      <div class="card"><img src="img/5.png" alt=""><div class="card-info"><h3>Afghanistan</h3><p>Asia</p></div></div>
+      <div class="card"><img src="img/6.png" alt=""><div class="card-info"><h3>Afghanistan</h3><p>Asia</p></div></div>
+    </div>
+    <div class="right-column">
+      <!-- 6 cards -->
+      <div class="card"><img src="img/7.png" alt=""><div class="card-info"><h3>Albania</h3><p>Europe</p></div></div>
+      <div class="card"><img src="img/8.png" alt=""><div class="card-info"><h3>Albania</h3><p>Europe</p></div></div>
+      <div class="card"><img src="img/9.png" alt=""><div class="card-info"><h3>Albania</h3><p>Europe</p></div></div>
+      <div class="card"><img src="img/10.png" alt=""><div class="card-info"><h3>Albania</h3><p>Europe</p></div></div>
+      <div class="card"><img src="img/11.png" alt=""><div class="card-info"><h3>Albania</h3><p>Europe</p></div></div>
+      <div class="card"><img src="img/12.png" alt=""><div class="card-info"><h3>Albania</h3><p>Europe</p></div></div>
+    </div>
+  </div>
+</section>
+<section class="load-more">
+  <button>Load More</button>
+</section>
+
+<section class="footer">
+  <div class="social-icons">
+    <a href="#"><i class="ri-facebook-line"></i></a>
+    <a href="#"><i class="ri-twitter-line"></i></a>
+    <a href="#"><i class="ri-linkedin-line"></i></a>
+    <a href="#"><i class="ri-instagram-line"></i></a>
+  </div>
+  <p>Example@gmail.com</p>
+  <p>Copyright © 2025 Name . all rights reserved</p>
+</section>
+
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+  const swiper = new Swiper(".mySwiper", {
+    loop: true,
+    navigation: {
+      nextEl: ".swiper-button-next",
+      prevEl: ".swiper-button-prev",
+    },
+  });
+</script>
+</body>
+</html>

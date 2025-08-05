@@ -1,0 +1,100 @@
+/* ---------- Mobile: max-width 768px ---------- */
+@media (max-width: 768px) {
+  /* Navbar */
+  .nav {
+    position: absolute;
+    top: 60px;
+    right: 7%;
+    background: #fff;
+    flex-direction: column;
+    display: none;
+    padding: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    z-index: 999;
+  }
+
+  #menu-toggle:checked + .hamburger + .nav {
+    display: flex;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  /* Home */
+  .welcome h1 {
+    font-size: 2.5rem;
+  }
+
+  .line.left,
+  .line.right {
+    width: 150px;
+    transform: none;
+  }
+
+  .home-images {
+    flex-direction: column-reverse;
+    align-items: center;
+  }
+
+  .home-images .swiper, .home-images .fixed-image {
+    width: 90%;
+    height: auto;
+    margin-left: 20px;
+}
+  .swiper-button-next,
+  .swiper-button-prev {
+    width: auto;
+    height: auto;
+  }
+
+  /* Cards */
+ .cards {
+    margin-left: 0;
+    padding: 40px 5%;
+}
+  .cards .card-columns {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .left-column,
+  .right-column {
+    width: 100%;
+  }
+
+  .card {
+    width: 100%;
+  }
+}
+
+/* ---------- Tablet: min 769px and max 1024px ---------- */
+@media (min-width: 769px) and (max-width: 1024px) {
+  header {
+    padding: 20px 4%;
+  }
+
+  .nav {
+    gap: 15px;
+  }
+
+  .home-images {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .home-images .swiper,
+  .home-images .fixed-image {
+    width: 48%;
+    height: auto;
+  }
+
+  .cards {
+    margin-left: 20px;
+  }
+
+  .card {
+    width: 95%;
+  }
+}
